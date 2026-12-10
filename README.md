@@ -124,5 +124,5 @@ The project code was reviewed, customized, and tested as part of the development
 ## 👨‍💻 Author
 
 Your Name :PAVITHRA V
-
+Course : BCA
 React E-Commerce Storefront Project
