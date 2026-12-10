@@ -3,10 +3,6 @@
 
 A responsive e-commerce web application built using React. Users can browse products, view product details, filter products by category, search products, sort by price, and manage their shopping cart.
 
-## 🌐 Live Demo
-
-[View Live Website](ADD_YOUR_VERCEL_OR_NETLIFY_URL_HERE)
-
 ## 📌 Project Description
 
 This project is a React-based e-commerce storefront that fetches product information from the Fake Store API.
@@ -64,13 +60,13 @@ API endpoints used:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone 
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd YOUR_PROJECT_FOLDER
+cd milestone2
 ```
 
 ### 3. Install dependencies
@@ -117,9 +113,7 @@ ecommerce-store/
 
 ## 🚀 Deployment
 
-**Live Website:** ADD_YOUR_DEPLOYED_WEBSITE_URL
-
-**GitHub Repository:** ADD_YOUR_GITHUB_REPOSITORY_URL
+**GitHub Repository:** 
 
 ## 🤖 AI Assistance Disclosure
 
@@ -129,6 +123,6 @@ The project code was reviewed, customized, and tested as part of the development
 
 ## 👨‍💻 Author
 
-Your Name
+Your Name :PAVITHRA V
 
 React E-Commerce Storefront Project
