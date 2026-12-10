@@ -60,7 +60,7 @@ API endpoints used:
 ### 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/Pavithra-cmd-beep/ecommerce-store.git
 ```
 
 ### 2. Navigate to the project folder
@@ -113,7 +113,7 @@ ecommerce-store/
 
 ## 🚀 Deployment
 
-**GitHub Repository:** 
+**GitHub Repository:** https://github.com/Pavithra-cmd-beep/ecommerce-store.git
 
 ## 🤖 AI Assistance Disclosure
 
